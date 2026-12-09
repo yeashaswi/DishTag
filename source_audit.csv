@@ -1,0 +1,25 @@
+,Affected rows
+Exact repeated full rows (extra occurrences),0
+Repeated literal URLs (extra occurrences),0
+Repeated canonical URLs (extra occurrences),39264
+Repeated normalized name + address (extra occurrences),39223
+Rows with query or fragment in URL,51717
+Missing canonical URL requiring identity fallback,0
+Rating marked NEW,2208
+Rating marked -,69
+Ratings with whitespace around slash,20377
+"Other non-null, invalid rating formats or values",0
+Price strings with thousands separators,6917
+Non-null prices rejected by parsing or range,0
+"Missing, negative, non-integer or invalid vote counts",0
+Rows with multiple restaurant formats,7727
+Rows with multiple cuisines,39265
+Unrecognized non-null book_table flags,0
+Unrecognized non-null online_order flags,0
+Whitespace normalization in name,0
+Whitespace normalization in address,2
+Whitespace normalization in location,0
+Whitespace normalization in rest_type,0
+Whitespace normalization in cuisines,0
+Whitespace normalization in listed_in(type),0
+Whitespace normalization in listed_in(city),0

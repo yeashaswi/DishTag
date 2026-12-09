@@ -1,0 +1,4 @@
+Outcome,Observed,Q1,Q3,Lower fence,Upper fence,Below fence,Above fence,Min,Max
+price_inr,12398,250.0,600.0,-275.0,1125.0,0,720,40.0,6000.0
+rating,9460,3.3,3.9,2.3999999999999995,4.8,25,9,1.8,4.9
+votes,12453,4.0,120.0,-170.0,294.0,0,1649,0.0,16345.0
