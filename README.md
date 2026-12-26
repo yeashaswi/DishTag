@@ -1,4 +1,4 @@
-# RestoBudget
+# DishTag
 
 **What can a restaurant's listing tell us about the cost of a meal for two in Bengaluru?**
 
