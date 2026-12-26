@@ -7,7 +7,7 @@
 
 This project takes a Zomato scrape from raw listings to a model-ready dataset. The product question is whether a restaurant's neighbourhood, type, cuisines, online ordering and table booking are enough to estimate its listed cost for two.
 
-[View the executed notebook on GitHub](RestoBudget.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/yeashaswi/RestoBudget/blob/main/RestoBudget.ipynb)
+[View the executed notebook on GitHub](DishTag.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/yeashaswi/DishTag/blob/main/DishTag.ipynb)
 
 ## What came out of the analysis
 
