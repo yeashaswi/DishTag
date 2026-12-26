@@ -1,5 +1,8 @@
 # DishTag
 
+**Name:** Yashaswi Vunnam  
+**Registration Number:** 26BCE0718
+
 **What can a restaurant's listing tell us about the cost of a meal for two in Bengaluru?**
 
 This project takes a Zomato scrape from raw listings to a model-ready dataset. The product question is whether a restaurant's neighbourhood, type, cuisines, online ordering and table booking are enough to estimate its listed cost for two.
